@@ -1,0 +1,66 @@
+This is BibTeX, Version 0.99e
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: Transformer.aux
+Reallocating 'name_of_file' (item size: 1) to 9 items.
+The style file: IEEEtran.bst
+Reallocating 'name_of_file' (item size: 1) to 11 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Database file #1: references.bib
+Warning--I didn't find a database entry for ""
+Warning--I didn't find a database entry for "hoque2025ai"
+Warning--I didn't find a database entry for "alhammad2025deep"
+Warning--I didn't find a database entry for "thanjaivadivel2025enconv"
+Warning--I didn't find a database entry for "gautam2024esdnn"
+Warning--I didn't find a database entry for "rashid2025ensemble"
+Warning--I didn't find a database entry for "jawed2026hybrid"
+-- IEEEtran.bst version 1.14 (2015/08/26) by Michael Shell.
+-- http://www.michaelshell.org/tex/ieeetran/bibtex/
+-- See the "IEEEtran_bst_HOWTO.pdf" manual for usage information.
+
+Done.
+You've used 24 entries,
+            4087 wiz_defined-function locations,
+            959 strings with 12934 characters,
+and the built_in function-call counts, 17548 in all, are:
+= -- 1551
+> -- 494
+< -- 83
++ -- 246
+- -- 118
+* -- 848
+:= -- 2732
+add.period$ -- 48
+call.type$ -- 24
+change.case$ -- 24
+chr.to.int$ -- 66
+cite$ -- 24
+duplicate$ -- 1422
+empty$ -- 1251
+format.name$ -- 136
+if$ -- 4093
+int.to.chr$ -- 0
+int.to.str$ -- 24
+missing$ -- 269
+newline$ -- 95
+num.names$ -- 24
+pop$ -- 583
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 2
+skip$ -- 1437
+stack$ -- 0
+substring$ -- 372
+swap$ -- 1137
+text.length$ -- 61
+text.prefix$ -- 0
+top$ -- 5
+type$ -- 24
+warning$ -- 0
+while$ -- 53
+width$ -- 26
+write$ -- 275
+(There were 7 warnings)

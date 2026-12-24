@@ -1,0 +1,1025 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.10.8)  25 OCT 2026 23:50
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./CVIM_2027.tex
+(CVIM_2027.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+(D:\Installed Softwares\MiKTeX\tex/latex/ieeetran\IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+\@IEEEtrantmpdimenA=\dimen150
+\@IEEEtrantmpdimenB=\dimen151
+\@IEEEtrantmpdimenC=\dimen152
+\@IEEEtrantmpcountA=\count276
+\@IEEEtrantmpcountB=\count277
+\@IEEEtrantmpcountC=\count278
+\@IEEEtrantmptoksA=\toks17
+LaTeX Font Info:    Trying to load font information for OT1+ptm on input line 5
+03.
+(D:\Installed Softwares\MiKTeX\tex/latex/psnfss\ot1ptm.fd
+File: ot1ptm.fd 2001/06/04 font definitions for OT1/ptm.
+)
+-- Using 8.5in x 11in (letter) paper.
+-- Using PDF output.
+\@IEEEnormalsizeunitybaselineskip=\dimen153
+-- This is a 10 point document.
+LaTeX Encoding Info:    Redeclaring text command \textunderscore (encoding ?) o
+n input line 937.
+\CLASSINFOnormalsizebaselineskip=\dimen154
+\CLASSINFOnormalsizeunitybaselineskip=\dimen155
+\IEEEnormaljot=\dimen156
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <5> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <11> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <17> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <20> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 1090.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/it' in size <24> not available
+(Font)              Font shape `OT1/ptm/b/it' tried instead on input line 1090.
+
+\IEEEquantizedlength=\dimen157
+\IEEEquantizedlengthdiff=\dimen158
+\IEEEquantizedtextheightdiff=\dimen159
+\IEEEilabelindentA=\dimen160
+\IEEEilabelindentB=\dimen161
+\IEEEilabelindent=\dimen162
+\IEEEelabelindent=\dimen163
+\IEEEdlabelindent=\dimen164
+\IEEElabelindent=\dimen165
+\IEEEiednormlabelsep=\dimen166
+\IEEEiedmathlabelsep=\dimen167
+\IEEEiedtopsep=\skip49
+\c@section=\count279
+\c@subsection=\count280
+\c@subsubsection=\count281
+\c@paragraph=\count282
+\c@IEEEsubequation=\count283
+\abovecaptionskip=\skip50
+\belowcaptionskip=\skip51
+\c@figure=\count284
+\c@table=\count285
+\@IEEEeqnnumcols=\count286
+\@IEEEeqncolcnt=\count287
+\@IEEEsubeqnnumrollback=\count288
+\@IEEEquantizeheightA=\dimen168
+\@IEEEquantizeheightB=\dimen169
+\@IEEEquantizeheightC=\dimen170
+\@IEEEquantizeprevdepth=\dimen171
+\@IEEEquantizemultiple=\count289
+\@IEEEquantizeboxA=\box53
+\@IEEEtmpitemindent=\dimen172
+\IEEEPARstartletwidth=\dimen173
+\c@IEEEbiography=\count290
+\@IEEEtranrubishbin=\box54
+)
+** ATTENTION: Overriding command lockouts (line 8).
+(D:\Installed Softwares\MiKTeX\tex/latex/cite\cite.sty
+LaTeX Info: Redefining \cite on input line 302.
+LaTeX Info: Redefining \nocite on input line 332.
+Package: cite 2015/02/27  v 5.5
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2026/05/19 v2.18d AMS math features
+\@mathmargin=\skip52
+
+For additional information on amsmath, use the `?' option.
+(D:\Installed Softwares\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(D:\Installed Softwares\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks18
+\ex@=\dimen174
+))
+(D:\Installed Softwares\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen175
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count291
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count292
+\leftroot@=\count293
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count294
+\DOTSCASE@=\count295
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box55
+\strutbox@=\box56
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen176
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count296
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count297
+\dotsspace@=\muskip17
+\c@parentequation=\count298
+\dspbrk@lvl=\count299
+\tag@help=\toks19
+\row@=\count300
+\column@=\count301
+\maxfields@=\count302
+\andhelp@=\toks20
+\eqnshift@=\dimen177
+\alignsep@=\dimen178
+\tagshift@=\dimen179
+\tagwidth@=\dimen180
+\totwidth@=\dimen181
+\lineht@=\dimen182
+\@envbody=\toks21
+\multlinegap=\skip53
+\multlinetaggap=\skip54
+\mathdisplay@stack=\toks22
+LaTeX Info: Redefining \[ on input line 2965.
+LaTeX Info: Redefining \] on input line 2966.
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(D:\Installed Softwares\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(D:\Installed Softwares\MiKTeX\tex/latex/algorithms\algorithmic.sty
+Package: algorithmic 2009/08/24 v0.1 Document Style `algorithmic'
+
+(D:\Installed Softwares\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks23
+)
+\c@ALC@unique=\count303
+\c@ALC@line=\count304
+\c@ALC@rem=\count305
+\c@ALC@depth=\count306
+\ALC@tlm=\skip55
+\algorithmicindent=\skip56
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen183
+\Gin@req@width=\dimen184
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/base\textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(D:\Installed Softwares\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen185
+\lightrulewidth=\dimen186
+\cmidrulewidth=\dimen187
+\belowrulesep=\dimen188
+\belowbottomsep=\dimen189
+\aboverulesep=\dimen190
+\abovetopsep=\dimen191
+\cmidrulesep=\dimen192
+\cmidrulekern=\dimen193
+\defaultaddspace=\dimen194
+\@cmidla=\count307
+\@cmidlb=\count308
+\@aboverulesep=\dimen195
+\@belowrulesep=\dimen196
+\@thisruleclass=\count309
+\@lastruleclass=\count310
+\@thisrulewidth=\dimen197
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip57
+\multirow@cntb=\count311
+\multirow@dima=\skip58
+\bigstrutjot=\dimen198
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/tools\array.sty
+Package: array 2026/02/24 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen199
+\ar@mcellbox=\box57
+\extrarowheight=\dimen256
+\NC@list=\toks24
+\extratabsurround=\skip59
+\backup@length=\skip60
+\ar@cellbox=\box58
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen257
+\captionmargin=\dimen258
+\caption@leftmargin=\dimen259
+\caption@rightmargin=\dimen260
+\caption@width=\dimen261
+\caption@indent=\dimen262
+\caption@parindent=\dimen263
+\caption@hangindent=\dimen264
+Package caption Info: Unknown document class (or package),
+(caption)             standard defaults will be used.
+Package caption Info: \@makecaption = \long macro:#1#2->\ifx \@captype \@IEEEta
+blestring \footnotesize \bgroup \par \centering \@IEEEtabletopskipstrut {\norma
+lfont \footnotesize #1}\\{\normalfont \footnotesize \scshape #2}\par \addvspace
+ {0.5\baselineskip }\egroup \@IEEEtablecaptionsepspace \else \@IEEEfigurecaptio
+nsepspace \setbox \@tempboxa \hbox {\normalfont \footnotesize {#1.}\nobreakspac
+e \nobreakspace #2}\ifdim \wd \@tempboxa >\hsize \setbox \@tempboxa \hbox {\nor
+malfont \footnotesize {#1.}\nobreakspace \nobreakspace }\parbox [t]{\hsize }{\n
+ormalfont \footnotesize \noindent \unhbox \@tempboxa #2}\else \ifCLASSOPTIONcon
+ference \hbox to\hsize {\normalfont \footnotesize \hfil \box \@tempboxa \hfil }
+\else \hbox to\hsize {\normalfont \footnotesize \box \@tempboxa \hfil }\fi \fi 
+\fi  on input line 1175.
+)
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+\c@caption@flags=\count312
+\c@continuedfloat=\count313
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count314
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count315
+) (D:\Installed Softwares\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+
+(D:\Installed Softwares\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(D:\Installed Softwares\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(D:\Installed Softwares\MiKTeX\tex/generic/pdfescape\pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(D:\Installed Softwares\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(D:\Installed Softwares\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(D:\Installed Softwares\MiKTeX\tex/generic/infwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(D:\Installed Softwares\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+
+(D:\Installed Softwares\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(D:\Installed Softwares\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count316
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count317
+)
+(D:\Installed Softwares\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen265
+\Hy@linkcounter=\count318
+\Hy@pagecounter=\count319
+
+(D:\Installed Softwares\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(D:\Installed Softwares\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count320
+
+(D:\Installed Softwares\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count321
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen266
+
+(D:\Installed Softwares\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(D:\Installed Softwares\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count322
+\Field@Width=\dimen267
+\Fld@charsize=\dimen268
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring OFF on input line 6111.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count323
+\c@Item=\count324
+\c@Hfootnote=\count325
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(D:\Installed Softwares\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+\Fld@listcount=\count326
+\c@bookmark@seq@number=\count327
+
+(D:\Installed Softwares\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(D:\Installed Softwares\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip61
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count328
+\lst@gtempboxa=\box59
+\lst@token=\toks25
+\lst@length=\count329
+\lst@currlwidth=\dimen269
+\lst@column=\count330
+\lst@pos=\count331
+\lst@lostspace=\dimen270
+\lst@width=\dimen271
+\lst@newlines=\count332
+\lst@lineno=\count333
+\lst@maxwidth=\dimen272
+
+(D:\Installed Softwares\MiKTeX\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count334
+\lst@skipnumbers=\count335
+\lst@framebox=\box60
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/diagbox\diagbox.sty
+Package: diagbox 2020/02/09 v2.3 Making table heads with diagonal lines
+
+(D:\Installed Softwares\MiKTeX\tex/latex/pict2e\pict2e.sty
+Package: pict2e 2020/09/30 v0.4b Improved picture commands (HjG,RN,JT)
+
+(D:\Installed Softwares\MiKTeX\tex/latex/pict2e\pict2e.cfg
+File: pict2e.cfg 2016/02/05 v0.1u pict2e configuration for teTeX/TeXLive
+)
+Package pict2e Info: Driver file: pdftex.def on input line 112.
+Package pict2e Info: Driver file for pict2e: p2e-pdftex.def on input line 114.
+
+(D:\Installed Softwares\MiKTeX\tex/latex/pict2e\p2e-pdftex.def
+File: p2e-pdftex.def 2016/02/05 v0.1u Driver-dependant file (RN,HjG,JT)
+)
+\pIIe@GRAPH=\toks26
+\@arclen=\dimen273
+\@arcrad=\dimen274
+\pIIe@tempdima=\dimen275
+\pIIe@tempdimb=\dimen276
+\pIIe@tempdimc=\dimen277
+\pIIe@tempdimd=\dimen278
+\pIIe@tempdime=\dimen279
+\pIIe@tempdimf=\dimen280
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count336
+\calc@Bcount=\count337
+\calc@Adimen=\dimen281
+\calc@Bdimen=\dimen282
+\calc@Askip=\skip62
+\calc@Bskip=\skip63
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count338
+\calc@Cskip=\skip64
+)
+\diagbox@boxa=\box61
+\diagbox@boxb=\box62
+\diagbox@boxm=\box63
+\diagbox@wd=\dimen283
+\diagbox@ht=\dimen284
+\diagbox@insepl=\dimen285
+\diagbox@insepr=\dimen286
+\diagbox@outsepl=\dimen287
+\diagbox@outsepr=\dimen288
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/placeins\placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/sttools\stfloats.sty
+Package: stfloats 2025/06/18 v3.4 Improve float mechanism and baselineskip sett
+ings
+\@dblbotnum=\count339
+\c@dblbotnumber=\count340
+)
+(D:\Installed Softwares\MiKTeX\tex/latex/l3kernel\l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-09-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count341
+)
+(CVIM_2027.aux
+
+LaTeX Warning: Label `fig:pipeline' multiply defined.
+
+)
+\openout1 = `CVIM_2027.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+
+-- Lines per column: 56 (exact).
+(D:\Installed Softwares\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count342
+\scratchdimen=\dimen289
+\scratchbox=\box64
+\nofMPsegments=\count343
+\nofMParguments=\count344
+\everyMPshowfont=\toks27
+\MPscratchCnt=\count345
+\MPscratchDim=\dimen290
+\MPnumerator=\count346
+\makeMPintoPDFobject=\count347
+\everyMPtoPDFconversion=\toks28
+) (D:\Installed Softwares\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(D:\Installed Softwares\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring OFF on input line 35.
+
+(CVIM_2027.out) (CVIM_2027.out)
+\@outlinefile=\write3
+\openout3 = `CVIM_2027.out'.
+
+\c@lstlisting=\count348
+LaTeX Font Info:    Calculating math sizes for size <24> on input line 67.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 67.
+
+
+(D:\Installed Softwares\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 67.
+
+
+(D:\Installed Softwares\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 7
+0.
+
+(D:\Installed Softwares\MiKTeX\tex/latex/psnfss\ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [1{C:/Users/Pankaj Pali/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{D:/
+Installed Softwares/MiKTeX/fonts/enc/dvips/base/8r.enc}
+
+
+] [2] [3]
+Underfull \hbox (badness 3803) in paragraph at lines 174--174
+[]|\OT1/ptm/m/n/8 Central In-dian Medic-i-nal Plant
+ []
+
+[4]
+<MedLeafFormerLite v3 Architecture.png, id=334, 1780.6525pt x 890.32625pt>
+File: MedLeafFormerLite v3 Architecture.png Graphic file (type png)
+<use MedLeafFormerLite v3 Architecture.png>
+Package pdftex.def Info: MedLeafFormerLite v3 Architecture.png  used on input l
+ine 812.
+(pdftex.def)             Requested size: 490.19843pt x 245.0918pt.
+<MedLeafFormerLite.png, id=337, 934.99312pt x 525.46312pt>
+File: MedLeafFormerLite.png Graphic file (type png)
+<use MedLeafFormerLite.png>
+Package pdftex.def Info: MedLeafFormerLite.png  used on input line 854.
+(pdftex.def)             Requested size: 252.0pt x 141.62036pt.
+<dataset_class0_healthy.jpg, id=340, 642.4pt x 856.19875pt>
+File: dataset_class0_healthy.jpg Graphic file (type jpg)
+<use dataset_class0_healthy.jpg>
+Package pdftex.def Info: dataset_class0_healthy.jpg  used on input line 869.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+<dataset_class1_borer.jpg, id=341, 642.4pt x 856.19875pt>
+File: dataset_class1_borer.jpg Graphic file (type jpg)
+<use dataset_class1_borer.jpg>
+Package pdftex.def Info: dataset_class1_borer.jpg  used on input line 873.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+<dataset_class2_witches.jpg, id=342, 642.4pt x 856.19875pt>
+File: dataset_class2_witches.jpg Graphic file (type jpg)
+<use dataset_class2_witches.jpg>
+Package pdftex.def Info: dataset_class2_witches.jpg  used on input line 877.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+<dataset_class3_frosty.jpg, id=343, 642.4pt x 856.19875pt>
+File: dataset_class3_frosty.jpg Graphic file (type jpg)
+<use dataset_class3_frosty.jpg>
+Package pdftex.def Info: dataset_class3_frosty.jpg  used on input line 881.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+<dataset_class4_blackpod.jpg, id=344, 642.4pt x 856.19875pt>
+File: dataset_class4_blackpod.jpg Graphic file (type jpg)
+<use dataset_class4_blackpod.jpg>
+Package pdftex.def Info: dataset_class4_blackpod.jpg  used on input line 885.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+File: dataset_class0_healthy.jpg Graphic file (type jpg)
+<use dataset_class0_healthy.jpg>
+Package pdftex.def Info: dataset_class0_healthy.jpg  used on input line 890.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+File: dataset_class1_borer.jpg Graphic file (type jpg)
+<use dataset_class1_borer.jpg>
+Package pdftex.def Info: dataset_class1_borer.jpg  used on input line 894.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+File: dataset_class2_witches.jpg Graphic file (type jpg)
+<use dataset_class2_witches.jpg>
+Package pdftex.def Info: dataset_class2_witches.jpg  used on input line 898.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+File: dataset_class3_frosty.jpg Graphic file (type jpg)
+<use dataset_class3_frosty.jpg>
+Package pdftex.def Info: dataset_class3_frosty.jpg  used on input line 902.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+File: dataset_class4_blackpod.jpg Graphic file (type jpg)
+<use dataset_class4_blackpod.jpg>
+Package pdftex.def Info: dataset_class4_blackpod.jpg  used on input line 906.
+(pdftex.def)             Requested size: 92.87622pt x 123.78636pt.
+
+Underfull \vbox (badness 3333) has occurred while \output is active []
+
+ [5 <./MedLeafFormerLite v3 Architecture.png (PNG copy)> <./MedLeafFormerLite.p
+ng>]
+[6 <./dataset_class0_healthy.jpg> <./dataset_class1_borer.jpg> <./dataset_class
+2_witches.jpg> <./dataset_class3_frosty.jpg> <./dataset_class4_blackpod.jpg>]
+Overfull \hbox (15.11029pt too wide) in paragraph at lines 1000--1009
+ [][] 
+ []
+
+
+LaTeX Warning: Reference `eq:loss' on page 7 undefined on input line 1013.
+
+LaTeX Font Info:    Trying to load font information for OT1+pcr on input line 1
+105.
+(D:\Installed Softwares\MiKTeX\tex/latex/psnfss\ot1pcr.fd
+File: ot1pcr.fd 2001/06/04 font definitions for OT1/pcr.
+)
+Underfull \hbox (badness 3735) in paragraph at lines 1103--1111
+[]\OT1/ptm/m/n/10 Per-image in-fer-ence la-tency is mea-sured with a 1-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1103--1111
+\OT1/ptm/m/n/10 image batch over 200 timed for-ward passes. Each
+ []
+
+
+Underfull \hbox (badness 5652) in paragraph at lines 1103--1111
+\OT1/ptm/m/n/10 tim-ing call is brack-eted by hard-ware syn-chro-ni-sa-tion
+ []
+
+[7]
+Underfull \hbox (badness 10000) in paragraph at lines 1175--1177
+[]\OT1/ptm/m/n/10 the Py-Torch CPU and GPU RNGs
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 1175--1177
+\OT1/ptm/m/n/10 (seeded via \OT1/pcr/m/n/10 torch.manual_seed \OT1/ptm/m/n/10 a
+nd
+ []
+
+
+LaTeX Warning: Reference `eq:loss' on page 8 undefined on input line 1199.
+
+<MedLeafFormerLite_block.png, id=387, 1374.63562pt x 458.46281pt>
+File: MedLeafFormerLite_block.png Graphic file (type png)
+<use MedLeafFormerLite_block.png>
+Package pdftex.def Info: MedLeafFormerLite_block.png  used on input line 1204.
+(pdftex.def)             Requested size: 490.19843pt x 163.48647pt.
+
+LaTeX Warning: Reference `eq:loss' on page 8 undefined on input line 1212.
+
+
+LaTeX Warning: Reference `eq:loss' on page 8 undefined on input line 1212.
+
+<model_comparison.png, id=390, 722.7pt x 433.62pt>
+File: model_comparison.png Graphic file (type png)
+<use model_comparison.png>
+Package pdftex.def Info: model_comparison.png  used on input line 1252.
+(pdftex.def)             Requested size: 252.0pt x 151.20026pt.
+[8]
+<perclass_f1.png, id=408, 542.025pt x 274.626pt>
+File: perclass_f1.png Graphic file (type png)
+<use perclass_f1.png>
+Package pdftex.def Info: perclass_f1.png  used on input line 1347.
+(pdftex.def)             Requested size: 252.0pt x 127.6788pt.
+<perclass_precrec.png, id=409, 794.97pt x 274.626pt>
+File: perclass_precrec.png Graphic file (type png)
+<use perclass_precrec.png>
+Package pdftex.def Info: perclass_precrec.png  used on input line 1356.
+(pdftex.def)             Requested size: 252.0pt x 87.0524pt.
+<roc_ResNet50.png, id=415, 361.35pt x 303.534pt>
+File: roc_ResNet50.png Graphic file (type png)
+<use roc_ResNet50.png>
+Package pdftex.def Info: roc_ResNet50.png  used on input line 1401.
+(pdftex.def)             Requested size: 239.39923pt x 201.09726pt.
+ [9 <./MedLeafFormerLite_block.png>]
+<roc_EfficientNet-B0.png, id=426, 361.35pt x 303.534pt>
+File: roc_EfficientNet-B0.png Graphic file (type png)
+<use roc_EfficientNet-B0.png>
+Package pdftex.def Info: roc_EfficientNet-B0.png  used on input line 1408.
+(pdftex.def)             Requested size: 239.39923pt x 201.09726pt.
+<roc_MobileNetV3-Small.png, id=427, 361.35pt x 303.534pt>
+File: roc_MobileNetV3-Small.png Graphic file (type png)
+<use roc_MobileNetV3-Small.png>
+Package pdftex.def Info: roc_MobileNetV3-Small.png  used on input line 1415.
+(pdftex.def)             Requested size: 239.39923pt x 201.09726pt.
+<cm_norm_ResNet50.png, id=429, 361.35pt x 303.534pt>
+File: cm_norm_ResNet50.png Graphic file (type png)
+<use cm_norm_ResNet50.png>
+Package pdftex.def Info: cm_norm_ResNet50.png  used on input line 1437.
+(pdftex.def)             Requested size: 165.12378pt x 138.70564pt.
+<cm_norm_EfficientNet-B0.png, id=430, 361.35pt x 303.534pt>
+File: cm_norm_EfficientNet-B0.png Graphic file (type png)
+<use cm_norm_EfficientNet-B0.png>
+Package pdftex.def Info: cm_norm_EfficientNet-B0.png  used on input line 1441.
+(pdftex.def)             Requested size: 165.12378pt x 138.70564pt.
+<cm_norm_MobileNetV3-Small.png, id=431, 361.35pt x 303.534pt>
+File: cm_norm_MobileNetV3-Small.png Graphic file (type png)
+<use cm_norm_MobileNetV3-Small.png>
+Package pdftex.def Info: cm_norm_MobileNetV3-Small.png  used on input line 1445
+.
+(pdftex.def)             Requested size: 165.12378pt x 138.70564pt.
+<efficiency_comparison.png, id=434, 722.7pt x 289.08pt>
+File: efficiency_comparison.png Graphic file (type png)
+<use efficiency_comparison.png>
+Package pdftex.def Info: efficiency_comparison.png  used on input line 1471.
+(pdftex.def)             Requested size: 252.0pt x 100.80016pt.
+<pareto_f1_vs_params.png, id=435, 469.755pt x 303.534pt>
+File: pareto_f1_vs_params.png Graphic file (type png)
+<use pareto_f1_vs_params.png>
+Package pdftex.def Info: pareto_f1_vs_params.png  used on input line 1480.
+(pdftex.def)             Requested size: 252.0pt x 162.83139pt.
+<latency_distribution.png, id=438, 469.755pt x 274.626pt>
+File: latency_distribution.png Graphic file (type png)
+<use latency_distribution.png>
+Package pdftex.def Info: latency_distribution.png  used on input line 1503.
+(pdftex.def)             Requested size: 252.0pt x 147.32364pt.
+ [10 <./model_comparison.png> <./perclass_f1.png> <./perclass_precrec.png>]
+Underfull \hbox (badness 5050) in paragraph at lines 1561--1561
+[]|\OT1/ptm/m/n/8 VGG/ResNet/Inception en-
+ []
+
+[11 <./roc_ResNet50.png> <./roc_EfficientNet-B0.png> <./roc_MobileNetV3-Small.p
+ng>]
+Underfull \hbox (badness 1484) in paragraph at lines 1668--1669
+[]|\OT1/ptm/m/n/8 Apply copper-based fungi-cide; im-prove
+ []
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1673.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 1673.
+
+[12 <./cm_norm_ResNet50.png> <./cm_norm_EfficientNet-B0.png> <./cm_norm_MobileN
+etV3-Small.png> <./efficiency_comparison.png> <./pareto_f1_vs_params.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 1697--1704
+[]\OT1/ptm/b/n/10 Implications for thresh-olded triage. \OT1/ptm/m/n/10 A sim-p
+le
+ []
+
+
+Underfull \hbox (badness 4467) in paragraph at lines 1710--1718
+\OT1/ptm/m/n/10 at $\OT1/cmr/m/n/10 224 \OMS/cmsy/m/n/10 ^^B \OT1/cmr/m/n/10 22
+4$ \OT1/ptm/m/n/10 in-put res-o-lu-tion re-quires ap-prox-i-mately
+ []
+
+[13 <./latency_distribution.png>]
+
+LaTeX Warning: Reference `ssec:rq' on page 14 undefined on input line 1749.
+
+[14]
+Underfull \hbox (badness 1990) in paragraph at lines 1916--1928
+\OT1/ptm/m/n/10 transfer-learned CNN ar-chi-tec-tures for multi-class co-coa
+ []
+
+[15]
+<training_curves_grid.png, id=516, 867.24pt x 397.485pt>
+File: training_curves_grid.png Graphic file (type png)
+<use training_curves_grid.png>
+Package pdftex.def Info: training_curves_grid.png  used on input line 1960.
+(pdftex.def)             Requested size: 490.19843pt x 224.67648pt.
+ (CVIM_2027.bbl
+Underfull \hbox (badness 4518) in paragraph at lines 59--63
+[]\OT1/ptm/m/n/8 M. Than-jaivadi-vel, C. Gob-i-nath, J. Vel-lingiri, S. Kali-ra
+j, and
+ []
+
+)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [16 <./training_curves_grid.png>]
+<perepoch_ResNet50.png, id=529, 722.7pt x 252.945pt>
+File: perepoch_ResNet50.png Graphic file (type png)
+<use perepoch_ResNet50.png>
+Package pdftex.def Info: perepoch_ResNet50.png  used on input line 1991.
+(pdftex.def)             Requested size: 252.0pt x 88.20015pt.
+File: cm_norm_ResNet50.png Graphic file (type png)
+<use cm_norm_ResNet50.png>
+Package pdftex.def Info: cm_norm_ResNet50.png  used on input line 2001.
+(pdftex.def)             Requested size: 252.0pt x 211.68034pt.
+File: roc_ResNet50.png Graphic file (type png)
+<use roc_ResNet50.png>
+Package pdftex.def Info: roc_ResNet50.png  used on input line 2009.
+(pdftex.def)             Requested size: 252.0pt x 211.68034pt.
+<perepoch_EfficientNet-B0.png, id=530, 722.7pt x 252.945pt>
+File: perepoch_EfficientNet-B0.png Graphic file (type png)
+<use perepoch_EfficientNet-B0.png>
+Package pdftex.def Info: perepoch_EfficientNet-B0.png  used on input line 2019.
+
+(pdftex.def)             Requested size: 252.0pt x 88.20015pt.
+File: cm_norm_EfficientNet-B0.png Graphic file (type png)
+<use cm_norm_EfficientNet-B0.png>
+Package pdftex.def Info: cm_norm_EfficientNet-B0.png  used on input line 2028.
+(pdftex.def)             Requested size: 252.0pt x 211.68034pt.
+File: roc_EfficientNet-B0.png Graphic file (type png)
+<use roc_EfficientNet-B0.png>
+Package pdftex.def Info: roc_EfficientNet-B0.png  used on input line 2035.
+(pdftex.def)             Requested size: 252.0pt x 211.68034pt.
+<perepoch_MobileNetV3-Small.png, id=531, 722.7pt x 252.945pt>
+File: perepoch_MobileNetV3-Small.png Graphic file (type png)
+<use perepoch_MobileNetV3-Small.png>
+Package pdftex.def Info: perepoch_MobileNetV3-Small.png  used on input line 204
+5.
+(pdftex.def)             Requested size: 252.0pt x 88.20015pt.
+
+Underfull \hbox (badness 1931) in paragraph at lines 2048--2048
+\OT1/ptm/m/n/10 over 10 epochs. The smaller-capacity net-work sat-u-rates
+ []
+
+File: cm_norm_MobileNetV3-Small.png Graphic file (type png)
+<use cm_norm_MobileNetV3-Small.png>
+Package pdftex.def Info: cm_norm_MobileNetV3-Small.png  used on input line 2054
+.
+(pdftex.def)             Requested size: 252.0pt x 211.68034pt.
+File: roc_MobileNetV3-Small.png Graphic file (type png)
+<use roc_MobileNetV3-Small.png>
+Package pdftex.def Info: roc_MobileNetV3-Small.png  used on input line 2063.
+(pdftex.def)             Requested size: 252.0pt x 211.68034pt.
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 2120.
+
+Underfull \hbox (badness 4144) in paragraph at lines 2134--2137
+[]\OT1/ptm/m/n/10 Table []XVII[] re-pro-duces the per-epoch loss and ac-
+ []
+
+
+Underfull \hbox (badness 1939) in paragraph at lines 2134--2137
+\OT1/ptm/m/n/10 cu-racy of ResNet-50 (the longest train-ing run). Equiv-
+ []
+
+
+Underfull \hbox (badness 4242) in paragraph at lines 2134--2137
+\OT1/ptm/m/n/10 a-lent CSVs for the other two mod-els are saved to
+ []
+
+[17 <./perepoch_ResNet50.png> <./perepoch_EfficientNet-B0.png>]
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+LaTeX Warning: `h' float specifier changed to `ht'.
+
+
+** Conference Paper **
+Before submitting the final camera ready copy, remember to:
+
+ 1. Manually equalize the lengths of two columns on the last page
+ of your paper;
+
+ 2. Ensure that any PostScript and/or PDF output post-processing
+ uses only Type 1 fonts and that every step in the generation
+ process uses the appropriate paper size.
+
+[18 <./perepoch_MobileNetV3-Small.png>] [19] [20
+
+] (CVIM_2027.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-09-09>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `CVIM_2027.out' has not changed.
+(rerunfilecheck)             Checksum: 34115D3D8741C261F9112B11CEF67335;12851.
+ ) 
+Here is how much of TeX's memory you used:
+ 15612 strings out of 467392
+ 247954 string characters out of 5412830
+ 696582 words of memory out of 5000000
+ 44578 multiletter control sequences out of 15000+600000
+ 682937 words of font info for 158 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 74i,15n,79p,1320b,1139s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<D:/Installed Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><D:/
+Installed Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><D:/Instal
+led Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><D:/Installed So
+ftwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><D:/Installed Softwares
+/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><D:/Installed Softwares/MiKTeX
+/fonts/type1/public/amsfonts/cm/cmmi8.pfb><D:/Installed Softwares/MiKTeX/fonts/
+type1/public/amsfonts/cm/cmmib10.pfb><D:/Installed Softwares/MiKTeX/fonts/type1
+/public/amsfonts/cm/cmr10.pfb><D:/Installed Softwares/MiKTeX/fonts/type1/public
+/amsfonts/cm/cmr6.pfb><D:/Installed Softwares/MiKTeX/fonts/type1/public/amsfont
+s/cm/cmr7.pfb><D:/Installed Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmr
+8.pfb><D:/Installed Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+<D:/Installed Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><D:/Ins
+talled Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><D:/Installed 
+Softwares/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><D:/Installed Softwar
+es/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb><D:/Installed Software
+s/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><D:/Installed Softwares/MiKTeX/font
+s/type1/urw/times/utmb8a.pfb><D:/Installed Softwares/MiKTeX/fonts/type1/urw/tim
+es/utmbi8a.pfb><D:/Installed Softwares/MiKTeX/fonts/type1/urw/times/utmr8a.pfb>
+<D:/Installed Softwares/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
+Output written on CVIM_2027.pdf (20 pages, 4393953 bytes).
+PDF statistics:
+ 711 PDF objects out of 1000 (max. 8388607)
+ 172 named destinations out of 1000 (max. 500000)
+ 617 words of extra memory for PDF output out of 10000 (max. 10000000)
+

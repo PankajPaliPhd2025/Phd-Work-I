@@ -1,0 +1,66 @@
+\documentclass[conference,10pt]{IEEEtran}
+
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{subcaption}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\usepackage{listings}
+\usepackage{diagbox}
+\usepackage{placeins}
+\usepackage{stfloats}
+\usepackage{graphicx}
+
+
+% Images are inside the "figures" folder
+\graphicspath{{figures/}}
+
+\begin{document}
+	
+	\title{PDF Viewer Test 01}
+	
+	\author{
+		\IEEEauthorblockN{Pankaj Pali}
+		\IEEEauthorblockA{
+			Department of Computer Science and Engineering\\
+			IIITDM Jabalpur
+		}
+	}
+	
+	\maketitle
+	
+	\begin{abstract}
+		This is a test document to verify that LaTeX compilation and the
+		TeXstudio embedded PDF viewer are working correctly.
+	\end{abstract}
+	
+	\section{Introduction}
+	
+	This is a simple test document.
+	
+	If this document compiles successfully, the generated PDF can be
+	opened inside TeXstudio.
+	
+	\section{Test Figure}
+	
+	\begin{figure}[htbp]
+		\centering
+		\includegraphics[width=0.8\linewidth]{class_distribution.png}
+		\caption{Test image for verifying image loading.}
+		\label{fig:test}
+	\end{figure}
+	
+	\section{Conclusion}
+	
+	The PDF viewer test is complete.
+	
+\end{document}
